@@ -20,7 +20,7 @@ I'm currently **open to work** and looking for a Frontend Developer role where I
 
 ## 📫 Let's Connect
 - 🌐 Portfolio: [mdzuana](https://mdzuana.github.io/)
-- 💼 LinkedIn: [your-linkedin-link](www.linkedin.com/in/munazirds)
+- 💼 LinkedIn: [Muna](www.linkedin.com/in/munazirds)
 - 📧 Email: mdzuanadev@gmail.com
 
 Feel free to reach out. I'd love to chat! ✨
